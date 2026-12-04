@@ -4,3 +4,10 @@ Business Intelligence & Data Visualization, Cameron Neidrich, Semester: Fall 202
 ## Skills
 - Git
 - R
+- Web Scraping
+- API
+- Data visualization
+- Presenting
+- Data Cleaning
+- Data Merging
+- Data Validation
